@@ -230,6 +230,7 @@ h2 span { color: #8c918a; }
   .intro-stats { gap: 30px; margin-top: 42px; }
   .services, .price-section, .gallery-section { padding: 80px 0 85px; }
   .section-heading-row { display: block; margin-bottom: 37px; }
+  .section-heading-row h2 { margin-top: 16px; }
   .section-heading-row > p { margin: 24px 0 0; }
   .service-grid { grid-template-columns: 1fr; gap: 15px; }
   .service-image { height: 210px; }
